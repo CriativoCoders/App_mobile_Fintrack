@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "932400700004",
+    "project_id": "fintrack-9bb98",
+    "storage_bucket": "fintrack-9bb98.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:932400700004:android:e2298a190a9539ad6ddd71",
+        "android_client_info": {
+          "package_name": "com.example.fintrack_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAaNryciz6P4KiE-VZZ-TAOVul-Rot6WQ0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:932400700004:android:358f3a509a533e386ddd71",
+        "android_client_info": {
+          "package_name": "com.fintrack.flutter_application_1"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAaNryciz6P4KiE-VZZ-TAOVul-Rot6WQ0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
